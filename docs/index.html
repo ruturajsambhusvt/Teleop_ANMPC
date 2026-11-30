@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t;}catch(e){}</script>
+<title>Teleoperator-Aware and CBF-Based Adaptive Nonlinear MPC for Shared Autonomy in Obstacle Avoidance of Legged Robots</title>
+<meta name="description" content="Project page for “Teleoperator-Aware and CBF-Based Adaptive Nonlinear MPC for Shared Autonomy in Obstacle Avoidance of Legged Robots” (Sambhus, Ahmad, Imran, Vijayan, Losey, Akbari Hamed, arXiv 2509.22815).">
+<link rel="canonical" href="https://ruturajsambhusvt.github.io/Teleop_ANMPC/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Teleoperator-Aware and CBF-Based Adaptive Nonlinear MPC for Shared Autonomy in Obstacle Avoidance of Legged Robots">
+<meta property="og:description" content="Shared autonomy for a Go2 quadruped: a user study with ten participants and 50 collision-free trials.">
+<meta property="og:url" content="https://ruturajsambhusvt.github.io/Teleop_ANMPC/">
+<meta property="og:image" content="https://ruturajsambhusvt.github.io/Teleop_ANMPC/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Google Scholar -->
+<meta name="citation_title" content="Teleoperator-Aware and CBF-Based Adaptive Nonlinear MPC for Shared Autonomy in Obstacle Avoidance of Legged Robots">
+<meta name="citation_author" content="Sambhus, Ruturaj S.">
+<meta name="citation_author" content="Ahmad, Muneeb">
+<meta name="citation_author" content="Imran, Basit Muhammad">
+<meta name="citation_author" content="Vijayan, Sujith">
+<meta name="citation_author" content="Losey, Dylan P.">
+<meta name="citation_author" content="Akbari Hamed, Kaveh">
+<meta name="citation_publication_date" content="2025">
+<meta name="citation_arxiv_id" content="2509.22815">
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "headline": "Teleoperator-Aware and CBF-Based Adaptive Nonlinear MPC for Shared Autonomy in Obstacle Avoidance of Legged Robots",
+ "name": "Teleoperator-Aware and CBF-Based Adaptive Nonlinear MPC for Shared Autonomy in Obstacle Avoidance of Legged Robots",
+ "author": [
+  {"@type": "Person", "name": "Ruturaj S. Sambhus"},
+  {"@type": "Person", "name": "Muneeb Ahmad"},
+  {"@type": "Person", "name": "Basit Muhammad Imran"},
+  {"@type": "Person", "name": "Sujith Vijayan"},
+  {"@type": "Person", "name": "Dylan P. Losey"},
+  {"@type": "Person", "name": "Kaveh Akbari Hamed"}
+ ],
+ "datePublished": "2025",
+ "dateModified": "2026-11-21",
+ "url": "https://ruturajsambhusvt.github.io/Teleop_ANMPC/",
+ "image": "https://ruturajsambhusvt.github.io/Teleop_ANMPC/assets/img/og.jpg",
+ "sameAs": ["https://arxiv.org/abs/2509.22815"]
+}
+</script>
+
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css?v=1">
+</head>
+<body>
+
+<nav class="bar" aria-label="Page sections">
+  <div class="wrap">
+    <a class="bar-home" href="#top">Shared-Autonomy ANMPC</a>
+    <ul>
+      <li><a href="#experiments">Experiments</a></li>
+      <li><a href="#method">Method</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#cite">Cite</a></li>
+    </ul>
+    <button class="theme" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </div>
+</nav>
+
+<main id="top">
+
+<!-- ───────────── Header ───────────── -->
+<header class="hero wrap">
+  <div class="hero-text">
+    <p class="venue">arXiv preprint, version 2, November 2026</p>
+    <h1>Teleoperator-Aware and CBF-Based Adaptive Nonlinear MPC for Shared Autonomy in Obstacle Avoidance of <span class="nb">Legged Robots</span></h1>
+    <p class="authors">
+      <span>Ruturaj S. Sambhus<sup>1</sup></span>
+      <span>Muneeb Ahmad<sup>1</sup></span>
+      <span>Basit Muhammad Imran<sup>1</sup></span>
+      <span>Sujith Vijayan<sup>2</sup></span>
+      <span>Dylan P. Losey<sup>1</sup></span>
+      <span>Kaveh Akbari Hamed<sup>1</sup></span>
+    </p>
+    <p class="affil">
+      <sup>1</sup> Mechanical Engineering, Virginia Tech<br>
+      <sup>2</sup> School of Neuroscience, Virginia Tech
+    </p>
+    <div class="links">
+      <a class="btn primary" href="https://arxiv.org/abs/2509.22815">Paper (arXiv)</a>
+      <a class="btn" href="https://arxiv.org/pdf/2509.22815">PDF</a>
+    </div>
+  </div>
+
+  <figure class="hero-fig">
+    <img src="assets/img/hero.jpg" width="1600" height="708" alt="A Go2 quadruped weaving between cardboard tubes toward target A. Its path is drawn in blue where the controller steers alone and in pink where the operator steps in, with times from 4 s to 26 s.">
+    <figcaption>One trial toward target A. Blue: the operator lets go and the ANMPC steers. Pink: the operator steps in at 5 s, and the ANMPC resumes at 8 s. From Fig. 1 of the paper.</figcaption>
+  </figure>
+</header>
+
+<!-- ───────────── Summary ───────────── -->
+<section class="wrap summary" aria-label="Summary">
+  <p class="lede">The operator drives a Go2 with a joystick, and an adaptive nonlinear MPC drives with them. It predicts the operator's next command from a model it fits online, plans around obstacles with control barrier functions, and blends its own command with theirs. In a study with ten people, operators worked about half as hard and no trial ended in a collision.</p>
+  <details>
+    <summary>Read the abstract</summary>
+    <p>Safe and effective collaboration between humans and autonomous legged robots is a fundamental challenge in shared autonomy, particularly for teleoperated systems navigating cluttered environments. Shared autonomy for legged robots remains challenging due to uncertain human commands, collision-avoidance requirements, and the need to coordinate high-level planning with dynamically feasible locomotion. This paper presents a teleoperator-aware, control barrier function (CBF)-based, adaptive nonlinear model predictive control (ANMPC) framework for shared autonomy of quadrupedal robots in obstacle-avoidance tasks. The framework employs a prescribed arbitration weight between human and robot actions while modeling human inputs using a noisily rational Boltzmann model, whose parameters are adapted online through a projected gradient descent (PGD) law based on observed joystick commands. CBF constraints are incorporated into a computationally efficient NMPC formulation to promote obstacle avoidance while accounting for predicted human actions. The hierarchical architecture integrates high-level CBF-based ANMPC (10 Hz), mid-level dynamics-aware NMPC (60 Hz) enforcing single rigid body (SRB) dynamics, and low-level nonlinear whole-body control (500 Hz). Human-in-the-loop hardware experiments with ten participants on a Unitree Go2 quadruped demonstrate real-time feasibility and collision-free navigation across 50 trials. Shared autonomy reduced average human control effort by 51% and joystick activity from 88% to 42% of trial time, with comparable obstacle clearance and significantly higher perceived assistance than manual operation. Simulation-based ablation studies demonstrate improved obstacle clearance across operator rationality levels and up to a 66% reduction in median human-action prediction error through online adaptation.</p>
+  </details>
+
+  <dl class="keys">
+    <div><dt>User study</dt><dd>10 participants, 50 trials, no collisions</dd></div>
+    <div><dt>Operator effort</dt><dd>51% lower than manual</dd></div>
+    <div><dt>Joystick in use</dt><dd>88% → 42% of the trial</dd></div>
+    <div><dt>Prediction error, simulation</dt><dd>66% lower with adaptation</dd></div>
+  </dl>
+</section>
+
+<!-- ───────────── Experiments ───────────── -->
+<section id="experiments" class="band">
+  <div class="wrap">
+    <h2>Human-in-the-loop experiments</h2>
+    <p class="sub">An 8.1 × 5.4 m room with ten cardboard tubes and two targets, A and B. Each of ten participants practiced in simulation, then ran five trials: two with manual control, two with shared autonomy, and one extra trial with a pile of ropes that the LiDAR does not detect. The operator stands beside the room, and a screen shows the robot and the ANMPC plan. Clips are cut from the experiment video and play at its speed.</p>
+
+    <h3 class="team">Subject 4, target A</h3>
+    <div class="pair even clip">
+      <figure>
+        <video muted loop playsinline preload="none" poster="assets/video/s4-shared.jpg" width="396" height="264" src="assets/video/s4-shared.mp4"></video>
+        <figcaption><b>Shared autonomy</b></figcaption>
+      </figure>
+      <figure>
+        <video muted loop playsinline preload="none" poster="assets/video/s4-manual.jpg" width="396" height="264" src="assets/video/s4-manual.mp4"></video>
+        <figcaption><b>Manual control</b></figcaption>
+      </figure>
+    </div>
+
+    <h3 class="team">Subject 7, target B</h3>
+    <div class="pair even clip">
+      <figure>
+        <video muted loop playsinline preload="none" poster="assets/video/s7-shared.jpg" width="396" height="264" src="assets/video/s7-shared.mp4"></video>
+        <figcaption><b>Shared autonomy</b></figcaption>
+      </figure>
+      <figure>
+        <video muted loop playsinline preload="none" poster="assets/video/s7-manual.jpg" width="396" height="264" src="assets/video/s7-manual.mp4"></video>
+        <figcaption><b>Manual control</b></figcaption>
+      </figure>
+    </div>
+
+    <h3 class="team">Ropes the LiDAR cannot see</h3>
+    <div class="pair even clip">
+      <figure>
+        <video muted loop playsinline preload="none" poster="assets/video/ropes-a.jpg" width="396" height="264" src="assets/video/ropes-a.mp4"></video>
+        <figcaption><b>Subject 4</b> The ropes lie near the far tubes. The screen at the lower left shows the ANMPC plan to the operator.</figcaption>
+      </figure>
+      <figure>
+        <video muted loop playsinline preload="none" poster="assets/video/ropes-b.jpg" width="396" height="264" src="assets/video/ropes-b.mp4"></video>
+        <figcaption><b>Subject 7</b></figcaption>
+      </figure>
+    </div>
+
+    <figure class="wide">
+      <img class="fig" src="assets/img/fig1.jpg" width="2400" height="442" alt="Three panels: a side view of the Go2 among ten tubes with the operator and display, the GUI with robot, obstacles, target and ANMPC plan, and a top view of one trial with operator activity marked." loading="lazy">
+      <figcaption>(a) Side view of one trial with the operator and the display. (b) The display: robot, obstacles, target and ANMPC plan. (c) Overhead view with the times when the operator was active.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ───────────── Method ───────────── -->
+<section id="method" class="wrap">
+  <h2>Method</h2>
+  <p class="sub">Three layers. At 10 Hz the teleoperator-aware ANMPC plans with a unicycle model, predicts the operator's command and blends its own command with the operator's. At 60 Hz a single-rigid-body NMPC turns the blended velocity into ground reaction forces. At 500 Hz a whole-body QP produces joint torques.</p>
+
+  <div class="scroll"><img class="fig overview" src="assets/img/overview.webp" width="2154" height="405" alt="Block diagram. The operator's joystick command feeds a high-level teleoperator-aware ANMPC with human-model adaptation and CBF-based NMPC at 10 Hz, then policy blending, a mid-level SRB-based NMPC at 60 Hz and a low-level nonlinear whole-body controller at 500 Hz. LiDAR supplies the state and obstacle map." loading="lazy"></div>
+
+  <div class="models">
+    <article>
+      <h3>Noisily rational operator</h3>
+      <p>The operator picks commands that are exponentially more likely the lower their cost Q, which rewards reaching the target and penalizes getting close to obstacles.</p>
+      $$P\big(u^{\mathrm H}\mid x,\theta\big)\propto e^{-\beta\,Q(x,u^{\mathrm H},\theta)}$$
+    </article>
+    <article class="couple">
+      <h3>Human action as a constraint</h3>
+      <p>The predicted command is a decision variable of the NMPC, held at a stationary point of Q. No closed-form solution is needed.</p>
+      $$\varphi\big(x,u^{\mathrm H},\hat\theta\big):=\nabla_{u^{\mathrm H}}Q\big(x,u^{\mathrm H},\hat\theta\big)=0$$
+    </article>
+    <article>
+      <h3>Obstacle safety</h3>
+      <p>A discrete-time CBF for each obstacle, with \(h_\ell=\lVert C_{xy}x-o_\ell\rVert-d_{\mathrm{th}}\). A penalized slack δ ≤ 0 keeps the problem feasible when the operator disagrees.</p>
+      $$h_\ell(x_{t+1})-h_\ell(x_t)\ge-\gamma\,h_\ell(x_t)+\delta_t$$
+    </article>
+  </div>
+
+  <h3>Blending and online adaptation</h3>
+  <p>The robot receives a fixed mix of the two commands. After each step, projected gradient descent moves the operator-model parameters so that the predicted command matches the joystick. The gradient comes from differentiating the stationarity condition, so no extra optimization is needed.</p>
+  <div class="scroll eq">
+    $$\begin{aligned} u(t)&=\lambda\,u^{\mathrm R}(t)+(1-\lambda)\,u^{\mathrm H}(t), &&\lambda=0.3\ (0.1\ \text{while the operator is active})\\ \hat\theta(t+1)&=\Pi_{\Theta}\Big(\hat\theta(t)+\mu\Big(\tfrac{\partial\varphi}{\partial\hat\theta}\Big)^{\!\top}\Big(\tfrac{\partial\varphi}{\partial u^{\mathrm H}}\Big)^{\!-\top}\Gamma\,\big(u^{\mathrm H}_{t|t}-u^{\mathrm H}(t)\big)\Big) &&\text{predicted minus measured command}\end{aligned}$$
+  </div>
+
+  <dl class="specs">
+    <div><dt>ANMPC rate</dt><dd>10 Hz, horizon N = 100 (10 s)</dd></div>
+    <div><dt>Decision variables</dt><dd>803</dd></div>
+    <div><dt>Solve time</dt><dd>17.4 ± 3.5 ms, CasADi + IPOPT, at most 20 iterations</dd></div>
+    <div><dt>Lower layers</dt><dd>SRB NMPC at 60 Hz, whole-body QP at 500 Hz</dd></div>
+    <div><dt>CBF</dt><dd>γ = 0.1, d<sub>th</sub> = 0.5 m, slack weight 10<sup>3</sup></dd></div>
+    <div><dt>Command limits</dt><dd>±0.4 m/s, ±0.8 rad/s</dd></div>
+    <div><dt>Sensing</dt><dd>Unitree L1 LiDAR for the obstacle map</dd></div>
+    <div><dt>Computer</dt><dd>Offboard Intel i9-12900F, 64 GB</dd></div>
+  </dl>
+</section>
+
+<!-- ───────────── Results ───────────── -->
+<section id="results" class="band">
+  <div class="wrap">
+    <h2>Results</h2>
+
+    <h3>User study: shared autonomy against manual control</h3>
+    <p class="sub">Averages over the shared-autonomy and manual trials of all ten participants. Operators did half the work for nearly the same completion time. Clearance from obstacles was about the same, so the study shows less effort but no significant safety gain. The simulations below vary the operator to test safety directly.</p>
+    <div class="scroll">
+    <table class="data">
+      <thead><tr><th>Measure</th><th class="num">Manual</th><th class="num">Shared autonomy</th><th class="num">Paired test</th></tr></thead>
+      <tbody>
+        <tr class="em"><td>Operator effort J<sup>H</sup>, mean squared command</td><td class="num">0.249</td><td class="num">0.122 (−51%)</td><td class="num"></td></tr>
+        <tr class="em"><td>Joystick in use, share of the trial</td><td class="num">88%</td><td class="num">42%</td><td class="num"></td></tr>
+        <tr><td>Completion time</td><td class="num">24.6 ± 3.7 s</td><td class="num">26.4 ± 3.9 s</td><td class="num">p = 0.16</td></tr>
+        <tr><td>Minimum distance to an obstacle</td><td class="num">0.45 ± 0.12 m</td><td class="num">0.44 ± 0.09 m</td><td class="num">p = 0.71</td></tr>
+        <tr><td>Time inside the 0.5 m margin</td><td class="num">1.5 ± 1.6 s</td><td class="num">1.8 ± 1.6 s</td><td class="num">p = 0.40</td></tr>
+        <tr><td>Collisions</td><td class="num">0</td><td class="num">0</td><td class="num"></td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="note">The closest estimated approach to an obstacle center was 0.16 m under manual control and 0.25 m under shared autonomy. A 1.7° heading offset between the state estimator and the LiDAR can move an obstacle 5 m away by about 0.15 m, and the videos confirm no contact in any trial.</p>
+
+    <div class="figs2">
+      <figure>
+        <img class="fig" src="assets/img/effort.webp" width="1629" height="1254" alt="Joystick linear and angular velocity commands over time for one participant, far sparser under shared autonomy than under manual control." loading="lazy">
+        <figcaption>Joystick commands from one participant. Under shared autonomy the operator lets go for long stretches.</figcaption>
+      </figure>
+      <figure>
+        <img class="fig" src="assets/img/survey.webp" width="1074" height="551" alt="Bar chart of 7-point Likert ratings for manual and shared control across comfort, assistance, adaptiveness, trust and preference." loading="lazy">
+        <figcaption>Survey on a 7-point scale. Shared autonomy felt far more assistive (paired t-test, p &lt; 0.001) and scored higher on adaptiveness, assistance, trust and preference. Manual control scored slightly higher on ease of use. Nine of ten participants would choose shared autonomy for eight hours of operation a day.</figcaption>
+      </figure>
+    </div>
+    <figure>
+      <img class="fig" src="assets/img/distance.webp" width="2000" height="952" alt="Minimum robot-to-obstacle distance over time for three participants under shared and manual control." loading="lazy">
+      <figcaption>Distance to the nearest obstacle over time for three participants, shared autonomy against manual control.</figcaption>
+    </figure>
+
+    <h3>Simulation: how rational is the operator?</h3>
+    <div class="pair">
+      <div>
+        <p>A simulated operator samples joystick commands from the Boltzmann model in RaiSim, with the Go2, ten obstacles and the full control stack. The rationality β runs from 1, very noisy, to 1000, nearly optimal, with ten trials per setting.</p>
+        <p>Shared control kept more clearance, most of all for noisy operators. At β = 1 only 5 of 10 manual runs reached the target within 130 s, against 10 of 10 with shared control. At β = 1000 the manual runs broke the 0.5 m margin in all 10 trials, and shared control with soft CBFs in none.</p>
+        <p>Hard and soft CBFs gave nearly the same clearance. With a 20-iteration limit the hard version often returned infeasible iterates anyway, so the robot uses the penalized slack.</p>
+      </div>
+      <figure>
+        <img class="fig" src="assets/img/rationality.webp" width="1050" height="540" alt="Box plots of minimum obstacle distance against operator rationality for full human control and shared control with soft and hard CBFs, with the 0.5 m threshold dashed." loading="lazy">
+        <figcaption>Minimum obstacle distance against operator rationality β. The dashed line is the 0.5 m margin.</figcaption>
+      </figure>
+    </div>
+
+    <h3>Simulation: does adaptation help?</h3>
+    <p>The operator model started from a poor guess and adapted with gain κ, where κ = 0 means no adaptation (β = 100, λ = 0.3, ten trials each). Adaptation cut the median prediction error from 0.262 to 0.117, 0.089 and 0.093 for κ = 0.01, 0.1 and 1, the best being 66% lower. Margin violations fell from 8 of 10 trials to 0, 2 and 0. The parameters settle on values that predict well rather than on the operator's true weights, since scaling all of them by the same factor leaves the predicted command unchanged.</p>
+    <div class="figs2">
+      <figure>
+        <img class="fig" src="assets/img/adaptation.webp" width="1050" height="480" alt="Box plots of human-action prediction error for adaptation gains 0, 0.01, 0.1 and 1." loading="lazy">
+        <figcaption>Prediction error against adaptation gain κ.</figcaption>
+      </figure>
+      <figure>
+        <img class="fig" src="assets/img/parameters.webp" width="1050" height="600" alt="Estimated operator-model parameters over time for three adaptation gains." loading="lazy">
+        <figcaption>Estimated operator-model parameters over time, mean and one standard deviation over ten trials.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── Cite ───────────── -->
+<section id="cite" class="wrap">
+  <h2>Cite</h2>
+  <div class="bib">
+    <button class="btn copy" type="button" data-copy="#bibtex">Copy BibTeX</button>
+    <pre id="bibtex"><code>@misc{sambhus2025teleoperator,
+  author        = {Sambhus, Ruturaj and Ahmad, Muneeb and Imran, Basit Muhammad and
+                   Vijayan, Sujith and Losey, Dylan P. and Akbari Hamed, Kaveh},
+  title         = {Teleoperator-Aware and {CBF}-Based Adaptive Nonlinear {MPC} for
+                   Shared Autonomy in Obstacle Avoidance of Legged Robots},
+  year          = {2025},
+  eprint        = {2509.22815},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO}
+}</code></pre>
+  </div>
+  <h3>Acknowledgment</h3>
+  <p>The work of R. Sambhus, M. Ahmad, S. Vijayan and K. Akbari Hamed is partially supported by the National Science Foundation under Grant 2423725. The human-subject experiments were approved by the Virginia Tech Institutional Review Board under Protocol No. 24-1013, and all participants gave informed consent.</p>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/img/arcol.webp" width="480" alt="ARCOL Lab: Agile Robots for Control, Optimization, and Learning" loading="lazy">
+    <img class="vt" src="assets/img/vt.png" width="751" height="142" alt="Virginia Tech" loading="lazy">
+    <p>Figures are from the arXiv preprint and clips from its experiment video.</p>
+  </div>
+</footer>
+
+<script defer src="assets/vendor/katex/katex.min.js"></script>
+<script defer src="assets/vendor/katex/auto-render.min.js"></script>
+<script defer src="assets/main.js?v=1"></script>
+</body>
+</html>
